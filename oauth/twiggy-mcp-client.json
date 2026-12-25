@@ -1,0 +1,8 @@
+{
+  "client_id": "https://kamaleshjk102007-dot.github.io/twiggy-oauth-cimd/oauth/twiggy-mcp-client.json",
+  "client_name": "Twiggy MCP Local Test",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback"
+  ],
+  "token_endpoint_auth_method": "none"
+}
